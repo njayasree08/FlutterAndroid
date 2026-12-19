@@ -92,9 +92,9 @@ AndroidFlutter/
 
 <img width="300" height="600" alt="trashed-1799918297-Screenshot_2026_1215_144518" src="https://github.com/user-attachments/assets/3a610251-65a0-4f7f-a51a-0fe37bf42c0b" />
 
-<img width="300" height="600" alt="trashed-1799918297-Screenshot_2026_1215_144626" src="https://github.com/user-attachments/assets/66fbe0ae-b630-4265-806d-820ce2b95053" />
+<img width="300" height="600" alt="trashed-1800269868-Screenshot_2026_1219_162444" src="https://github.com/user-attachments/assets/fe722cbe-0540-4b6e-9185-a706598f20ca" />
 
-<img width="300" height="600" alt="trashed-1799918297-Screenshot_2026_1215_144653" src="https://github.com/user-attachments/assets/1047595c-d801-4be0-bc80-c54c0682d9d4" />
+<img width="300" height="600" alt="trashed-1800269868-Screenshot_2026_1219_162727" src="https://github.com/user-attachments/assets/754a3498-391e-425e-bd9e-bb20d0f72230" />
 
 
 ----
