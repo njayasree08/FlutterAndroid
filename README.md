@@ -26,8 +26,10 @@ Welcome to my Flutter development repository! This repository contains multiple 
 
 ## Start With
 
+-This is one of my internship work analyze , learn the provide document.
 -Install all the required package and desktop , learn about android application basic.
--Start up with two basic application one , which makes me to understand the work flow of application.
+-Start up with two basic application , which makes me to understand the work flow of application.
+
 
 ----
 
