@@ -20,15 +20,15 @@ Welcome to my Flutter development repository! This repository contains multiple 
 
 ## Learning outcome
 
--Understanding Flutter application development.
--Developing interactive mobile applications.
--Exploring Flutter widgets and UI design.
+- Understanding Flutter application development.
+- Developing interactive mobile applications.
+- Exploring Flutter widgets and UI design.
 
 ## Start With
 
--This is one of my internship work analyze , learn the provide document.
--Install all the required package and desktop , learn about android application basic.
--Start up with two basic application , which makes me to understand the work flow of application.
+- This is one of my internship work analyze , learn the provide document.
+- Install all the required package and desktop , learn about android application basic.
+- Start up with two basic application , which makes me to understand the work flow of application.
 
 
 ----
